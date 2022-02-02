@@ -1,1 +1,1 @@
-[Home](https://github.com/zenitheesc/Probe/wiki/) | [Website](https://zenith.eesc.usp.br/) | [Facebook](facebook.com/zenitheesc) | © 2022 Zenith Aerospace
+[Home](https://github.com/zenitheesc/Probe/wiki/) | [Website](https://zenith.eesc.usp.br/) | [Our Projects](https://zenith.eesc.usp.br/en/projetos) | [Facebook](facebook.com/zenitheesc) | © 2022 Zenith Aerospace
