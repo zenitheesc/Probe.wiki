@@ -6,7 +6,3 @@ This space probe project was designed to be generic and modular, following a Sta
 
 In the next sections, there will be an overview of the project mission, hardware, software, and ground systems.
 
-## Relevant Links
-
-[Official Website](zenith.eesc.usp.br/)
-
