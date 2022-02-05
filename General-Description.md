@@ -2,14 +2,16 @@ The Probe is a space probe designed to carry a payload for the Brazilian Satelli
 
 The Probe consists of a structure, five boards stacked (CDH, OBC, EPS, and RAS), and a payload.
 
-All the boards and the structure were developed by Zenith Aerospace team. The payload is essentially the CubeSats and CanSats developed in the competition.
+All the boards and the structure were developed by the Zenith Aerospace team. The payload is essentially the CubeSats and CanSats developed in the competition.
 
-# Structure
+## Structure
 
-# Command and Data Handling (CDH)
+## Command and Data Handling (CDH)
 
-# Eletrical Power System (EPS)
+## Electrical Power System (EPS)
 
-# On-Board Computer (OBC)
+The Electrical Power System is divided into two boards: London, which is responsible for the charging of the batteries, current and voltage monitoring, and providing energy to the other subsystems with the appropriated voltage.
 
-# Remote Acquisition System (RAS)
+## On-Board Computer (OBC)
+
+## Remote Acquisition System (RAS)
