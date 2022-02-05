@@ -11,7 +11,7 @@
 
 # Space Probe
 
-* General Description
+* [General Description](https://github.com/zenitheesc/Probe/wiki/General-Description)
 * Data Package Information
 * System Behaviour
 * Power Budget
