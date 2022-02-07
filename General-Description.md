@@ -8,13 +8,21 @@ All the boards and the structure were developed by the Zenith Aerospace team. Th
 
 ## Command and Data Handling (CDH)
 
+The Command and Data Handling module is responsible for the coordination of the system through CAN communication, managing the data flow between subsystems and the ground station.
+
+This subsystem collects all relevant information about the system and packs the data into data frames, transmits telemetry back to Earth through LoRa and FSK modulation and, stores it on a non-volatile memory (SD card and flash memory).
+
+It has two radios: a 100 mW radio and a 2 W radio. The switch between radios and modulations is controlled by the STM32 microcontroller in the board.
+
+The tasks assigned to this subsystem are managed by the microcontroller with FreeRTOS.
+
 ## Electrical Power System (EPS)
 
 The Electrical Power System is divided into two boards: **London**, which is responsible for the charging of the batteries, current and voltage monitoring, and providing energy to the other subsystems with the appropriated voltage, and **Ribatski**, which is responsible for holding the batteries and the active temperature control of the batteries.
 
 The batteries are monitored by an SoC Monitor chip and their temperatures are measured by a thermistor interface, which controls a MOSFET through PWM.
 
-The EPS contains current and voltage monitors in order to provide information about the power budget of the system. In this design, the EPS system doesn't contain a microcontroller and the information is managed through I²C by the RAS's microcontroller.
+The EPS contains current and voltage monitors to provide information about the power budget of the system. In this design, the EPS system doesn't contain a microcontroller and the information is managed through I²C by the RAS's microcontroller.
 
 ## On-Board Computer (OBC)
 
