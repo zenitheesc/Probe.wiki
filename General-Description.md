@@ -26,7 +26,11 @@ The EPS contains current and voltage monitors to provide information about the p
 
 ## On-Board Computer (OBC)
 
+The On-Board Computer is responsible for the image acquisition of the system and also as an HTTP endpoint for OBSAT participants.
 
+This subsystem collects images periodically of the flight and receives OBSAT participants' packages through an HTTP endpoint. Those packages are stored in an SD card and also sent to the CDH subsystem through CAN communication.
+
+The module is managed by a Raspberry Pi Zero through a service framework, the [frameworkd](https://github.com/zenitheesc/frameworkd).
 
 ## Remote Acquisition System (RAS)
 
