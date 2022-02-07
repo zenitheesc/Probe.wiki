@@ -4,6 +4,8 @@ The Probe consists of a structure, five boards stacked (CDH, OBC, EPS, and RAS),
 
 All the boards and the structure were developed by the Zenith Aerospace team. The payload is essentially the CubeSats and CanSats developed in the competition.
 
+![System Diagram](https://github.com/zenitheesc/Probe/blob/main/Images/General-System.jpg)
+
 ## Structure
 
 ## Command and Data Handling (CDH)
