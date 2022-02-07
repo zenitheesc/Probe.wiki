@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/zenitheesc/Probe/wiki/)
 * [Abbreviation List](https://github.com/zenitheesc/Probe/wiki/Abbreviation-List)
-* System Requirements
+* [System Requirements](https://github.com/zenitheesc/Probe/wiki/System-Requirements)
 
 # Mission
 
