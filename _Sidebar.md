@@ -15,7 +15,7 @@
 * [Data Package Information](https://github.com/zenitheesc/Probe/wiki/Data-Package-Information)
 * [System Behaviour](https://github.com/zenitheesc/Probe/wiki/System-Behaviour)
 * Power Budget
-* Telecommands
+* [Telecommands](https://github.com/zenitheesc/Probe/wiki/Telecommands)
 
 ## Modules
 * [EPS](https://github.com/zenitheesc/Probe-EPS)
