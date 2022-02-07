@@ -13,7 +13,7 @@
 
 * [General Description](https://github.com/zenitheesc/Probe/wiki/General-Description)
 * [Data Package Information](https://github.com/zenitheesc/Probe/wiki/Data-Package-Information)
-* System Behaviour
+* [System Behaviour](https://github.com/zenitheesc/Probe/wiki/System-Behaviour)
 * Power Budget
 * Telecommands
 
