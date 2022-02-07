@@ -6,7 +6,7 @@
 
 # Mission
 
-* Mission Description
+* [Mission Description](https://github.com/zenitheesc/Probe/wiki/Mission-Description)
 * Mission Requirements
 
 # Space Probe
