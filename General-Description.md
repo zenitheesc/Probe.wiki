@@ -26,4 +26,12 @@ The EPS contains current and voltage monitors to provide information about the p
 
 ## On-Board Computer (OBC)
 
+
+
 ## Remote Acquisition System (RAS)
+
+The Remote Acquisition System is responsible for the independent instrumentation of the probe. This subsystem collects ambient information during the flight to ease the confection of a flight datalog. 
+
+It collects temperature, humidity, pressure, TVOC, CO², acceleration, and magnetic field information. All this data is managed by an STM32 microcontroller and the information is stored in an independent non-volatile memory (SD card and flash memory) in the board. This data is also sent to the CDH subsystem through CAN communication.
+
+The tasks assigned to this subsystem are managed by the microcontroller with FreeRTOS.
