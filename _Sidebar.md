@@ -12,7 +12,7 @@
 # Space Probe
 
 * [General Description](https://github.com/zenitheesc/Probe/wiki/General-Description)
-* Data Package Information
+* [Data Package Information](https://github.com/zenitheesc/Probe/wiki/Data-Package-Information)
 * System Behaviour
 * Power Budget
 * Telecommands
