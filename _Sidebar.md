@@ -19,7 +19,7 @@
 
 ## Modules
 * [EPS](https://github.com/zenitheesc/Probe-EPS)
-* [CDH](https://github.com/zenitheesc/Probe-CDH)
+* [CDH](https://github.com/zenitheesc/Probe-CDH/wiki)
 * [RAS](https://github.com/zenitheesc/Probe-RAS)
 * [OBC](https://github.com/zenitheesc/Probe-OBC)
 
